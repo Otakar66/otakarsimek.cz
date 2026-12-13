@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <url><loc>https://otakarsimek.cz/lakovna/</loc></url>
+  <url><loc>https://otakarsimek.cz/aplikace/</loc></url>
   <url>
     <loc>https://otakarsimek.cz/</loc>
     <changefreq>weekly</changefreq>

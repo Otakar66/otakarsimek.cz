@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <base href="/">
+  <script>
+    (function () {
+      var redirect = sessionStorage.getItem('spa-redirect');
+  
+      if (redirect) {
+        sessionStorage.removeItem('spa-redirect');
+  
+        if (redirect !== window.location.pathname) {
+          window.history.replaceState(
+            null,
+            '',
+            redirect
+          );
+        }
+      }
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Otakar Šimek Apps | Finance Manager a PaintMaster</title>
+
+  <meta
+    name="description"
+    content="Otakar Šimek Apps vytváří moderní software s důrazem na kvalitu, soukromí a férovost. Objevte Finance Manager a PaintMaster."
+  >
+
+  <meta name="author" content="Otakar Šimek">
+  <meta name="theme-color" content="#F2F6FC">
+
+  <link rel="canonical" href="https://otakarsimek.cz/aplikace/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Otakar Šimek Apps">
+
+  <meta
+    property="og:title"
+    content="Otakar Šimek Apps | Finance Manager a PaintMaster"
+  >
+
+  <meta
+    property="og:description"
+    content="Moderní aplikace s důrazem na kvalitu, soukromí a férovost. Finance Manager a PaintMaster."
+  >
+
+  <meta property="og:url" content="https://otakarsimek.cz/aplikace/">
+
+  <meta
+    property="og:image"
+    content="https://otakarsimek.cz/icons/Icon-512.png"
+  >
+
+  <!-- X / Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta
+    name="twitter:title"
+    content="Otakar Šimek Apps | Finance Manager a PaintMaster"
+  >
+
+  <meta
+    name="twitter:description"
+    content="Moderní aplikace s důrazem na kvalitu, soukromí a férovost."
+  >
+
+  <meta
+    name="twitter:image"
+    content="https://otakarsimek.cz/icons/Icon-512.png"
+  >
+
+  <!-- Structured Data: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Otakar Šimek Apps",
+    "url": "https://otakarsimek.cz/aplikace/",
+    "logo": "https://otakarsimek.cz/icons/Icon-512.png",
+    "email": "info@otakarsimek.cz",
+    "founder": {
+      "@type": "Person",
+      "name": "Otakar Šimek"
+    },
+    "description": "Otakar Šimek Apps vytváří moderní software s důrazem na kvalitu, soukromí a férovost. Mezi hlavní produkty patří Finance Manager a PaintMaster.",
+    "knowsAbout": [
+      "Finance Manager",
+      "PaintMaster",
+      "osobní finance",
+      "software pro autolakýrnické firmy",
+      "správa zakázek",
+      "fakturace",
+      "databáze automobilových barev"
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Otakar Šimek Apps",
+    "url": "https://otakarsimek.cz/aplikace/",
+    "inLanguage": "cs-CZ",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Otakar Šimek Apps"
+    }
+  }
+  </script>
+
+  <!-- iOS / PWA -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta
+    name="apple-mobile-web-app-status-bar-style"
+    content="default"
+  >
+  <meta
+    name="apple-mobile-web-app-title"
+    content="Otakar Šimek Apps"
+  >
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+  <main id="seo-hero" style="
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    box-sizing: border-box;
+    background: #F2F6FC;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #0A1E46;
+  ">
+    <div style="max-width: 720px;">
+      <h1 style="
+        margin: 0 0 16px;
+        font-size: clamp(40px, 7vw, 72px);
+        line-height: 1.08;
+      ">
+        Otakar Šimek Apps
+      </h1>
+
+      <p style="
+        margin: 0;
+        font-size: 20px;
+        line-height: 1.5;
+        color: #1565F5;
+        font-weight: 600;
+      ">
+        Poctivý software za poctivou cenu.
+      </p>
+    </div>
+  </main>
+
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var hero = document.getElementById('seo-hero');
+
+      if (hero) {
+        hero.style.display = 'none';
+      }
+    });
+  </script>
+
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
