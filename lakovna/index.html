@@ -185,6 +185,42 @@
   }
 }
 </script>
+<style id="os-jobs-v2">
+.osjob{background:#1b1c20;border:1px solid #37383d;border-radius:22px;overflow:hidden;margin:38px auto;max-width:1040px;overflow-wrap:anywhere}
+.osjob summary{display:grid;grid-template-columns:46% 1fr;align-items:center;cursor:pointer;list-style:none}
+.osjob summary::-webkit-details-marker{display:none}
+.osjob summary:focus-visible{outline:3px solid #ff947f;outline-offset:-4px}
+.osjob summary>img{width:100%;height:100%;min-height:290px;max-height:420px;object-fit:cover}
+.osjob .osinfo{padding:clamp(22px,4vw,48px);display:grid;gap:18px}
+.osjob small{color:#ff9985;font:700 12px system-ui;letter-spacing:.14em;text-transform:uppercase}
+.osjob strong{font:750 clamp(28px,4vw,48px)/1.08 system-ui;letter-spacing:-.04em}
+.osinfo>span{white-space:pre-line;color:#c5c6cb;line-height:1.55}
+.osinfo>b{background:#ff826b;border-radius:30px;color:#171415;font:650 15px system-ui;padding:13px 20px;justify-self:start}
+.osjob summary:hover b{background:#ffa08e}
+.osjob details[open] summary{grid-template-columns:1fr}
+.osjob details[open] .osinfo{padding-bottom:18px}
+.osjob details[open] summary>img,.osjob details[open] .osshow,.osjob details:not([open]) .oshide{display:none}
+.osjob .osphotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding:12px clamp(14px,3vw,34px) 22px}
+.osjob .osphotos a{display:block;color:white;text-decoration:none!important;align-self:start}
+.osphotos a:only-child{grid-column:1/-1}
+.osphotos img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;background:#121316;border-radius:14px}
+.osphotos a:hover img{outline:2px solid #ff907a}
+.osphotos a>span{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;font:500 15px/1.45 system-ui}
+.osphotos em{font:650 13px system-ui;padding:6px 12px;border-radius:30px;color:#eee;background:#34363c}
+.osphotos .before{background:#492d29;color:#ffb19b}
+.osphotos .during{background:#433823;color:#ffda8b}
+.osphotos .after{background:#193e35;color:#95ebc5}
+.osjob .osback,.oszoom button{background:#303137;color:white;padding:11px 18px;min-height:44px}
+.osjob .osback{display:block;margin:0 auto 24px}
+.osjob .osback:hover,.oszoom button:hover{background:#ff957d;color:#151619}
+dialog.oszoom{border:0;border-radius:18px;background:#151619;color:white;padding:12px;width:min(1140px,96vw);max-width:96vw;max-height:96dvh;margin:auto}
+.oszoom::backdrop{background:#060607ed}
+.oszoom img{width:100%;max-width:100%;height:70vh;height:70dvh;max-height:none;object-fit:contain;display:block;touch-action:pan-y pinch-zoom}
+.oszoom footer{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 0;padding:0;border:0}
+.oszoom output{flex:1;overflow-wrap:anywhere;font:500 15px system-ui}
+body:has(.oszoom[open]){overflow:hidden}
+@media(max-width:670px){.osjob summary,.osjob .osphotos{grid-template-columns:1fr}.osjob summary>img{min-height:0;height:260px}.oszoom output{flex-basis:100%}.oszoom img{height:60dvh}.oszoom footer{justify-content:center}}
+</style>
 </head><body>
 <header><a href="../index.html"><i></i>Otakar Šimek</a><nav><a href="../lakovna/">Lakovna</a><a href="../lakovani-skla/">Sklo</a><a href="../aplikace/">Aplikace</a><a href="../lakovna/#kontakt">Kontakt</a></nav></header>
 <main>
@@ -267,6 +303,9 @@ Navštivte můj e-shop MoravaColor.cz ↗
 </a>
 </div>
 </section>
+<!-- os-job-1797184400783-qevbtc --><section class="osjob" id="os-1797184400783-qevbtc" aria-label="Ford">
+<details><summary><img src="zakazky/1797184400783-qevbtc/3.jpg" alt="" loading="lazy"><span class="osinfo"><small>Autolakovna</small><strong>Ford</strong><span>Lakování nového nárazníku</span><b class="osshow">Prohlédnout fotografie (3) ↓</b><b class="oshide">Zavřít galerii ↑</b></span></summary>
+<div class="osphotos"><a href="zakazky/1797184400783-qevbtc/1.jpg" aria-label="Zvětšit snímek 1 – Průběh opravy · Základ na plasty a plnič"><img loading="lazy" src="zakazky/1797184400783-qevbtc/1.jpg" alt="Ford – Průběh opravy · Základ na plasty a plnič"><span><em class="during">Průběh opravy</em> Základ na plasty a plnič</span></a><a href="zakazky/1797184400783-qevbtc/2.jpg" aria-label="Zvětšit snímek 2 – Průběh opravy · Báze a lak"><img loading="lazy" src="zakazky/1797184400783-qevbtc/2.jpg" alt="Ford – Průběh opravy · Báze a lak"><span><em class="during">Průběh opravy</em> Báze a lak</span></a><a href="zakazky/1797184400783-qevbtc/3.jpg" aria-label="Zvětšit snímek 3 – Po opravě · Namontované na autě"><img loading="lazy" src="zakazky/1797184400783-qevbtc/3.jpg" alt="Ford – Po opravě · Namontované na autě"><span><em class="after">Po opravě</em> Namontované na autě</span></a></div><button type="button" class="osback">Zavřít galerii ↑</button></details></section>
 <section hidden id="galerie"><h2>Před opravou a po ní</h2><p>Posunutím dělicí čáry porovnáte oba snímky.</p><div class="grid"></div></section>
 <section class="grid" id="poptavka"><div><h2>Nezávazná poptávka</h2><p>Vyfoťte celý díl a pak detail poškození za denního světla. Registrační značku můžete zakrýt.</p></div>
 <form onsubmit="return false"><label>Značka, model a rok vozu<input required maxlength="90" placeholder="Např. Škoda Octavia, 2019"></label>
@@ -300,4 +339,31 @@ Zákazníky přijímám osobně i telefonicky.
 </p>
 <p><a href="mailto:info@moravacolor.cz">info@moravacolor.cz</a></p><p>Provozovna MoravaColor<br>Fügnerova 1785, 698 01 Veselí nad Moravou</p><a href="https://www.google.com/maps/search/?api=1&amp;query=F%C3%BCgnerova+1785+Vesel%C3%AD+nad+Moravou">Otevřít v mapách ↗</a></div></section>
 <script src="galerie.js"></script><script src="stranka.js"></script></main>
-<footer>© Otakar Šimek<nav><a href="https://www.moravacolor.cz/">MoravaColor.cz ↗</a><a href="../privacy/">Soukromí</a><a href="../terms/">Podmínky</a></nav></footer></body></html>
+<footer>© Otakar Šimek<nav><a href="https://www.moravacolor.cz/">MoravaColor.cz ↗</a><a href="../privacy/">Soukromí</a><a href="../terms/">Podmínky</a></nav></footer><script id="os-jobs-script">
+(()=>{
+ const d=document.createElement('dialog');
+ if(!d.showModal)return;
+ d.className='oszoom';d.setAttribute('aria-label','Zvětšené fotografie zakázky');
+ d.innerHTML='<img alt=""><footer><output aria-live="polite"></output><button aria-label="Předchozí fotografie">←</button><button aria-label="Další fotografie">→</button><button>Zavřít ×</button></footer>';
+ document.body.append(d);
+ const img=d.querySelector('img'),out=d.querySelector('output'),[prev,next,close]=d.querySelectorAll('button');
+ let list=[],i=0,start=null;
+ function show(n){
+  i=(n+list.length)%list.length;
+  img.src=list[i].href;img.alt=list[i].querySelector('img').alt;
+  out.textContent=(i+1)+' / '+list.length+'  ·  '+list[i].querySelector('span').textContent.trim();
+  prev.disabled=next.disabled=list.length===1;
+ }
+ prev.onclick=()=>show(i-1);next.onclick=()=>show(i+1);close.onclick=()=>d.close();
+ d.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();e.stopPropagation();show(i+(e.key==='ArrowRight'?1:-1))}};
+ img.ontouchstart=e=>start=e.touches.length===1?e.touches[0]:null;
+ img.ontouchcancel=()=>start=null;
+ img.ontouchend=e=>{if(!start)return;const t=e.changedTouches[0],x=t.clientX-start.clientX,y=t.clientY-start.clientY;start=null;if(Math.abs(x)>50&&Math.abs(x)>Math.abs(y)*1.5)show(i+(x<0?1:-1))};
+ document.querySelectorAll('.osjob').forEach(job=>{
+  const links=[...job.querySelectorAll('.osphotos a')],details=job.querySelector('details');
+  links.forEach((a,n)=>a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();list=links;show(n);d.showModal()});
+  job.querySelector('.osback').onclick=()=>{details.open=false;job.querySelector('summary').focus({preventScroll:true});job.scrollIntoView({block:'start'})};
+ });
+})();
+</script>
+</body></html>
