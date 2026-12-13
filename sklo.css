@@ -1,0 +1,36 @@
+[hidden]{display:none!important}
+#uvod .grid,.album{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#uvod .tile{padding:clamp(20px,2vw,32px);min-height:clamp(390px,35vw,490px)}
+#uvod .tile p{min-height:3.1em}
+#uvod .tile h2{font-size:clamp(26px,2.4vw,36px)}
+#uvod .tile:nth-child(2):before{background-image:linear-gradient(transparent 25%,#060707 99%),url(lakovani-skla/237.webp);background-position:56% center}
+#uvod .tile:nth-child(2):hover .btn{background:#ffdfb1}
+#uvod .tile:nth-child(3):before{background-image:linear-gradient(transparent 25%,#050609fa),url(mac.webp)}
+#uvod .tile:first-child:before{background-image:linear-gradient(transparent 25%,#050609fa),url(auto.webp)}
+#uvod .tile .btn{font-size:15px;padding:13px 18px}
+.split{display:grid;grid-template-columns:1fr 1.22fr;gap:5%;align-items:center;margin:42px 0}
+.split img{width:100%;border-radius:20px;aspect-ratio:1.35;object-fit:cover}
+.split h1{font-size:clamp(46px,6vw,80px);margin:14px 0 20px}
+.split p{margin-bottom:26px;max-width:42ch}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.15em;color:#ff917e;text-transform:uppercase}
+.line{border-top:1px solid #393a3c;padding-top:32px;margin-top:48px}
+.line p{max-width:66ch}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button,dialog button{background:#242529;color:white;padding:11px 17px;font-size:15px}
+.filters button[aria-pressed=true]{background:#fff;color:#111}
+.filters button:hover,dialog button:hover{background:#ffceb8;color:#111}
+.album button{border-radius:14px;overflow:hidden;background:#1e1f23;padding:0;text-align:left;color:white}
+.album img{display:block;width:100%;aspect-ratio:1.42;object-fit:cover}
+.album button:hover{outline:2px solid #ff917e}
+.album span{display:flex;justify-content:space-between;padding:15px 18px;gap:8px}
+.album span:after{content:'↗';color:#ff917e}
+dialog{background:#111216;color:white;border:none;border-radius:16px;padding:12px;max-width:96vw;max-height:96vh}
+dialog::backdrop{background:#050506ee}
+dialog img{max-width:89vw;max-height:73vh;margin:auto;display:block;border-radius:10px}
+dialog div{display:flex;gap:8px;align-items:center;margin-top:10px}
+dialog output{flex:1;font:14px system-ui}
+dialog button{padding:12px}
+body:has(dialog[open]){overflow:hidden}
+#kontakt-sklo strong{font-size:24px;color:#ff917e}
+@media(max-width:980px){#uvod .grid{grid-template-columns:1fr}#uvod .tile{min-height:330px}#uvod .tile p{min-height:auto}.album{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:26px}}
+@media(max-width:590px){.album{grid-template-columns:1fr}header nav{gap:12px;font-size:13px}.split{margin:28px 0}.line{margin-top:32px}.filters button{font-size:14px;padding:10px 13px}}

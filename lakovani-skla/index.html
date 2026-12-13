@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakování kaleného skla do kuchyní a koupelen | Otakar Šimek</title><meta name="description" content="Jednobarevné a perleťové lakování skleněných obkladů podle vzorníků RAL, NCS a Ref. Prohlédněte si realizace v kuchyních."><link rel="canonical" href="https://otakarsimek.cz/lakovani-skla/"><link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="../styl.css"><link rel="stylesheet" href="../sklo.css"></head><body>
+<header><a href="../index.html"><i></i>Otakar Šimek</a><nav><a href="../lakovna/">Lakovna</a><a href="../lakovani-skla/">Sklo</a><a href="../aplikace/">Aplikace</a><a href="#kontakt-sklo">Kontakt</a></nav></header>
+<main id="sklo">
+<div class="split"><div><div class="kicker">Sklo do interiéru</div><h1>Lakování skla</h1><p>Lakuji kalené sklo za kuchyňské linky, do sprchových koutů i na stěny koupelen. Odstín můžete sladit s pracovní deskou nebo zvolit výraznou barvu, která v místnosti vynikne.</p><a class="btn" href="#realizace">Prohlédnout realizace　↓</a></div><img src="008.webp" alt="Světlé lakované sklo v rohové kuchyni"></div>
+<section id="realizace" class="line"><h2>Sklo v kuchyních</h2>
+<div class="filters" role="group" aria-label="Odstíny skla"><button value="" aria-pressed="true">Všechny</button><button value="svetle" aria-pressed="false">Světlé</button><button value="sede" aria-pressed="false">Šedé a tmavé</button><button value="barva" aria-pressed="false">Výrazné barvy</button></div>
+<div class="album"><button data-kind="svetle"><img loading="lazy" src="237.webp" alt="Světlý skleněný obklad v bílé rohové kuchyni s dřevěnou deskou"><span>Světlé sklo v bílé kuchyni</span></button><button data-kind="barva"><img loading="lazy" src="89b.webp" alt="Oranžový obklad s otvory pro zásuvky u rohové pracovní desky"><span>Oranžová za pracovní deskou</span></button><button data-kind="sede"><img loading="lazy" src="d62.webp" alt="Šedé sklo kolem okna nad černou pracovní deskou"><span>Šedá nad černou deskou</span></button><button data-kind="barva"><img loading="lazy" src="d1f.webp" alt="Zelený skleněný panel mezi zásuvkami za kuchyňskou baterií"><span>Zelené sklo za dřezem</span></button><button data-kind="svetle"><img loading="lazy" src="008.webp" alt="Světlý obklad nad dřevěnou deskou v kuchyni s modrošedými skříňkami"><span>Světlé sklo v rohové lince</span></button><button data-kind="sede"><img loading="lazy" src="0d7.webp" alt="Tmavý skleněný panel mezi sporákem a digestoří"><span>Tmavé sklo za sporákem</span></button></div></section>
+<section class="grid line"><div><h2>Od sklenáře k lakování</h2><p>Spolupracuji se sklenáři, kteří mi přivezou hotové kalené sklo. Já se postarám o jeho lakování. U malých dílů se můžeme výjimečně domluvit i na lakování nekaleného skla.</p></div><div><h2>Jak vybrat odstín</h2><p>Nabízím jednobarevné i perleťové provedení. Odstín vybereme podle vzorníků RAL, NCS nebo Ref. Pokud už máte vybranou barvu, pošlete mi její kód.</p></div></section>
+<section class="grid line" id="kontakt-sklo"><div><h2>Nezávazná poptávka</h2><p>Napište mi, kam sklo přijde, kolik dílů potřebujete nalakovat a jaké mají rozměry.</p><a class="btn" href="mailto:info@moravacolor.cz?subject=Popt%C3%A1vka%20lakov%C3%A1n%C3%AD%20skla">Poptat lakování e-mailem　↗</a></div><div><a href="tel:+420603540161"><strong>+420 603 540 161</strong></a><p><a href="mailto:info@moravacolor.cz">info@moravacolor.cz</a></p><p>Otakar Šimek<br>Fügnerova 1785, Veselí nad Moravou<br>Pondělí až pátek 8:00–16:00</p></div></section>
+<dialog aria-label="Fotografie lakovaného skla"><img alt=""><div><output aria-live="polite"></output><button aria-label="Předchozí">←</button><button aria-label="Další">→</button><button aria-label="Zavřít">✕</button></div></dialog></main><script>(()=>{
+const root=document.querySelector('#sklo'),photos=[...root.querySelectorAll('.album button')],filters=[...root.querySelectorAll('.filters button')],box=root.querySelector('dialog'),large=box.querySelector('img');
+let current=0,group=photos;
+filters.forEach(f=>f.onclick=()=>{
+ filters.forEach(btn=>btn.setAttribute('aria-pressed',String(f===btn)));
+ photos.forEach(photo=>photo.hidden=!!f.value&&photo.dataset.kind!==f.value);
+ group=photos.filter(photo=>!photo.hidden);
+});
+function show(i){
+ current=(i+group.length)%group.length;
+ const img=group[current].querySelector('img');
+ large.src=img.src;large.alt=img.alt;
+ box.querySelector('output').textContent=(current+1)+' / '+group.length+' · '+group[current].innerText.trim();
+}
+photos.forEach(photo=>photo.onclick=()=>{show(group.indexOf(photo));box.showModal()});
+const [prev,next,close]=box.querySelectorAll('button');
+prev.onclick=()=>show(current-1);
+next.onclick=()=>show(current+1);
+close.onclick=()=>box.close();
+box.onclick=e=>{if(e.target===box)box.close()};
+box.onkeydown=e=>{if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()};
+let x=0;
+large.ontouchstart=e=>x=e.touches[0].clientX;
+large.ontouchend=e=>{let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>55)show(current-Math.sign(dx))};
+})();
+</script><footer>© Otakar Šimek<nav><a href="https://www.moravacolor.cz/">MoravaColor.cz ↗</a><a href="../privacy/">Soukromí</a><a href="../terms/">Podmínky</a></nav></footer></body></html>
